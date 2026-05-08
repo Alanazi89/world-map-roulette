@@ -1,0 +1,7 @@
+export type Country={name:string; code:string; capital:string; population:number; currency:string; language:string; timezone:string; continent:string; flag:string; landmark:string; fact:string; lat:number; lon:number};
+export const fallbackCountries: Country[] = [
+{name:'Japan',code:'JP',capital:'Tokyo',population:124000000,currency:'JPY',language:'Japanese',timezone:'UTC+9',continent:'Asia',flag:'🇯🇵',landmark:'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf',fact:'Japan has over 6,800 islands.',lat:35.6762,lon:139.6503},
+{name:'Egypt',code:'EG',capital:'Cairo',population:112700000,currency:'EGP',language:'Arabic',timezone:'UTC+2',continent:'Africa',flag:'🇪🇬',landmark:'https://images.unsplash.com/photo-1539650116574-75c0c6d73f96',fact:'The Great Pyramid stood as tallest structure for millennia.',lat:30.0444,lon:31.2357},
+{name:'Brazil',code:'BR',capital:'Brasília',population:203000000,currency:'BRL',language:'Portuguese',timezone:'UTC−3',continent:'South America',flag:'🇧🇷',landmark:'https://images.unsplash.com/photo-1483729558449-99ef09a8c325',fact:'Brazil holds most of Amazon rainforest.',lat:-15.7939,lon:-47.8828},
+{name:'France',code:'FR',capital:'Paris',population:68000000,currency:'EUR',language:'French',timezone:'UTC+1',continent:'Europe',flag:'🇫🇷',landmark:'https://images.unsplash.com/photo-1431274172761-fca41d930114',fact:'France is the world’s top tourist destination.',lat:48.8566,lon:2.3522}
+];
